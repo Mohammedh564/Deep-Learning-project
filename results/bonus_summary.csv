@@ -1,0 +1,3 @@
+Model,val_acc,val_f1,val_auc,test_acc,test_f1,test_auc,Epochs
+Original (paper),0.7287,0.7235,0.7964,0.7295,0.7241,0.7938,83.6667
+ReLU,0.7315,0.7255,0.7989,0.7344,0.7274,0.7966,62.3333
